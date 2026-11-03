@@ -126,6 +126,7 @@
 [
   "bitstruct"
   "enum"
+  "excuse"
   "faultdef"
   "interface"
   "struct"
